@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Typing Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR SAME -->
+<div class="navbar">
+    
+    <div class="logo">
+        <img src="logo.png" alt="Logo">
+        <span>Atith Bhakti</span>
+    </div>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+
+        <div class="dropdown">
+            <a href="index.html">Chalisa</a>
+            <div class="dropdown-content">
+                <a href="index.html">Hanuman Chalisa</a>
+                <a href="#">Durga Chalisa</a>
+            </div>
+        </div>
+
+        <a href="typing.html">Typing Practice</a>
+
+    </div>
+
+    <div class="signin">
+        <button onclick="openLogin()">Sign In</button>
+    </div>
+
+</div>
+
+<body>
+
+<div id="stats">Words: 0 | Speed: 0 WPM</div>
+
+<button id="toggleLang">Switch to English</button>
+
+<textarea id="output" placeholder="Type here..."></textarea>
+
+<div class="keyboard">
+
+    <div class="row">
+        <button data-key="१" data-shift="ऍ" data-eng="1"><span class="hin">१</span><small class="eng">1</small></button>
+        <button data-key="२" data-shift="ॅ" data-eng="2"><span class="hin">२</span><small class="eng">2</small></button>
+        <button data-key="३" data-shift="्र" data-eng="3"><span class="hin">३</span><small class="eng">3</small></button>
+        <button data-key="४" data-shift="र्" data-eng="4"><span class="hin">४</span><small class="eng">4</small></button>
+        <button data-key="५" data-shift="ज्ञ" data-eng="5"><span class="hin">५</span><small class="eng">5</small></button>
+        <button data-key="६" data-shift="त्र" data-eng="6"><span class="hin">६</span><small class="eng">6</small></button>
+        <button data-key="७" data-shift="क्ष" data-eng="7"><span class="hin">७</span><small class="eng">7</small></button>
+        <button data-key="८" data-shift="श्र" data-eng="8"><span class="hin">८</span><small class="eng">8</small></button>
+        <button data-key="९" data-shift="(" data-eng="9"><span class="hin">९</span><small class="eng">9</small></button>
+        <button data-key="०" data-shift=")" data-eng="0"><span class="hin">०</span><small class="eng">0</small></button>
+        <button data-key="-" data-shift="ः" data-eng="-"><span class="hin">-</span><small class="eng">_</small></button>
+        <button data-key="ृ" data-shift="ऋ" data-eng="="><span class="hin">ृ</span><small class="eng">+</small></button>
+        <button id="backspace">Backspace</button>
+    </div>
+
+     <div class="row">
+        <button data-key="ौ" data-shift="औ" data-eng="q"><span class="hin">ौ</span><small class="eng">Q</small></button>
+        <button data-key="ै" data-shift="ऐ" data-eng="w"><span class="hin">ै</span><small class="eng">W</small></button>
+        <button data-key="ा" data-shift="आ" data-eng="e"><span class="hin">ा</span><small class="eng">E</small></button>
+        <button data-key="ी" data-shift="ई" data-eng="r"><span class="hin">ी</span><small class="eng">R</small></button>
+        <button data-key="ू" data-shift="ऊ" data-eng="t"><span class="hin">ू</span><small class="eng">T</small></button>
+        <button data-key="ब" data-shift="भ" data-eng="y"><span class="hin">ब</span><small class="eng">Y</small></button>
+        <button data-key="ह" data-shift="ङ" data-eng="u"><span class="hin">ह</span><small class="eng">U</small></button>
+        <button data-key="ग" data-shift="घ" data-eng="i"><span class="hin">ग</span><small class="eng">I</small></button>
+        <button data-key="द" data-shift="ध" data-eng="o"><span class="hin">द</span><small class="eng">O</small></button>
+        <button data-key="ज" data-shift="झ" data-eng="p"><span class="hin">ज</span><small class="eng">P</small></button>
+        <button data-key="ड" data-shift="ढ" data-eng="["><span class="hin">ड</span><small class="eng">{</small></button>
+        <button data-key="़" data-shift="ञ" data-eng="]"><span class="hin">़</span><small class="eng">}</small></button>
+        <button data-key="ो" data-shift="ऑ" data-eng="\"><span class="hin">ो</span><small class="eng">|</small></button>
+    </div>
+
+    <div class="row">
+        <button data-key="ो" data-shift="ओ" data-eng="a"><span class="hin">ो</span><small class="eng">A</small></button>
+        <button data-key="े" data-shift="ए" data-eng="s"><span class="hin">े</span><small class="eng">S</small></button>
+        <button data-key="्" data-shift="अ" data-eng="d"><span class="hin">्</span><small class="eng">D</small></button>
+        <button data-key="ि" data-shift="इ" data-eng="f"><span class="hin">ि</span><small class="eng">F</small></button>
+        <button data-key="ु" data-shift="उ" data-eng="g"><span class="hin">ु</span><small class="eng">G</small></button>
+        <button data-key="प" data-shift="फ" data-eng="h"><span class="hin">प</span><small class="eng">H</small></button>
+        <button data-key="र" data-shift="ऱ" data-eng="j"><span class="hin">र</span><small class="eng">J</small></button>
+        <button data-key="क" data-shift="ख" data-eng="k"><span class="hin">क</span><small class="eng">K</small></button>
+        <button data-key="त" data-shift="थ" data-eng="l"><span class="hin">त</span><small class="eng">L</small></button>
+        <button data-key="च" data-shift="छ" data-eng=";"><span class="hin">च</span><small class="eng">:</small></button>
+        <button data-key="ट" data-shift="ठ" data-eng="'"><span class="hin">ट</span><small class="eng">"</small></button>
+    </div>
+
+    <div class="row">
+        <button data-key="ॆ" data-shift="ऎ" data-eng="z"><span class="hin">ॆ</span><small class="eng">Z</small></button>
+        <button data-key="ं" data-shift="ँ" data-eng="x"><span class="hin">ं</span><small class="eng">X</small></button>
+        <button data-key="म" data-shift="ण" data-eng="c"><span class="hin">म</span><small class="eng">C</small></button>
+        <button data-key="न" data-shift="ऩ" data-eng="v"><span class="hin">न</span><small class="eng">V</small></button>
+        <button data-key="व" data-shift="ऴ" data-eng="b"><span class="hin">व</span><small class="eng">B</small></button>
+        <button data-key="ल" data-shift="ळ" data-eng="n"><span class="hin">ल</span><small class="eng">N</small></button>
+        <button data-key="स" data-shift="श" data-eng="m"><span class="hin">स</span><small class="eng">M</small></button>
+        <button data-key="," data-shift="ष" data-eng=","><span class="hin">,</span><small class="eng"><</small></button>
+        <button data-key="." data-shift="।" data-eng="."><span class="hin">.</span><small class="eng">></small></button>
+        <button data-key="य" data-shift="य़" data-eng="/"><span class="hin">य</span><small class="eng">?</small></button>
+    </div>
+
+    <div class="row">
+        <button id="space">Space</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Atith Bhakti</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    
+    <div class="logo">
+        <img src="logo.png" alt="Atith Bhakti Logo">
+        <span>Atith Bhakti</span>
+    </div>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+
+        <!-- CHALISA DROPDOWN -->
+        <div class="dropdown">
+            <a href="#">Chalisa</a>
+            <div class="dropdown-content">
+                <a href="hanuman.html">Hanuman Chalisa</a>
+                <a href="#">Durga Chalisa</a>
+            </div>
+        </div>
+        
+
+        <!-- GENERAL KNOWLEDGE -->
+        <a href="typing.html">Typing Practice</a>
+
+    </div>
+
+    <div class="signin">
+        <button onclick="openLogin()">Sign In</button>
+    </div>
+
+</div>
+
+<!-- RUNNING TEXT -->
+<div class="marquee">
+    <span>✨ Atith Bhakti - Daily Bhakti, Hanuman Chalisa, aur Typing Practice (Hindi-Mangal Font \ English) ek hi jagah ✨</span>
+</div>
+
+<!-- LEFT AD -->
+<div class="ad-box left-ad">
+    📢 Yahan Advertisement Lagwayein <br><br>
+    💰 ₹100 per day <br><br>
+    <button onclick="openContact()">Contact Us</button>
+</div>
+
+<!-- RIGHT AD -->
+<div class="ad-box right-ad">
+    📢 Ad Space Available <br><br>
+    💰 ₹100 per day <br><br>
+    <button onclick="openContact()">Contact Us</button>
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+    <h1>श्री हनुमान चालीसा</h1>
+
+    <p align="center">
+        <h4>दोहा:</h4>
+    श्रीगुरु चरन सरोज रज, निज मन मुकुर सुधारि।<br>
+    बरनऊं रघुबर बिमल जसु, जो दायकु फल चारि॥<br><br>
+
+    बुद्धिहीन तनु जानिके, सुमिरौं पवन कुमार।<br>
+    बल बुद्धि विद्या देहु मोहिं, हरहु कलेश विकार॥<br><br>
+<h4>चौपाईः</h4>
+    जय हनुमान ज्ञान गुन सागर।<br>
+    जय कपीस तिहुँ लोक उजागर॥<br>
+    </p>
+    <p><button><a href="hanuman.html">Read More</a></button></p>
+</div>
+
+<!-- CONTACT MODAL -->
+<div id="contactModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeContact()">&times;</span>
+        <h2>Contact Us</h2>
+
+        <p>💬 Telegram:</p>
+       <div class="qr-container">
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://t.me/ATITH_BHAKTI" alt="Telegram QR Code" />
+    <div class="qr-caption">@ATITH_BHAKTI</div>
+</div>
+
+        <p>📍 Location: Delhi</p>
+    </div>
+</div> 
+
+<script src="script.js"></script>
+
+</body>
+</html>
